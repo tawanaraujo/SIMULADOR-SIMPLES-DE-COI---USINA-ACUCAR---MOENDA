@@ -1,13 +1,47 @@
-# SIMULADOR-SIMPLES-DE-COI---USINA-AÇUCAR---MOENDA
-Simulador extremamente básico de controle de motores e automação em usina de cana de açucar
+# Simulador Simplificado de COI — Usina
 
-ESTE É UM SIMULADOR SIMPLES COM CONTROLE MUITO SIMPLES DE MOTORES E FOI FEITO PURAMENTE PARA APRIMORAÇÃO DE CONCEITOS SOBRE MECANICA, FISICA, AUTOMAÇÃO E SOBRE TUDO A PROGRAMAÇÃO EM PYTHON UTILIZANDO A BIBLIOTECA PYGAME.
+Projeto desenvolvido em Python utilizando a biblioteca Pygame, com o objetivo de aprimorar conhecimentos sobre física, mecânica, automação e programação.
 
-DICAS:
-BOTÃO DE POTÊNCIA AINDA NÃO FUNCIONA
-BOTÃO ON = LIGA MOTORES
-BOTÃO OFF = DESLIGA MOTORES
-BOTÃO SHUT = FUNCIONA COMO UMA ESPECIE DE EMERGENCIA QUE NO FUTURO VAI REINICIAR OS PARAMETROS DOS MOTORES DE FORMA SEGURA
+## Versões disponíveis
 
-*A JANELA FECHARÁ AO CLICAR ESC
-*INSTALE A BIBLIOTECA PYGAME
+- **Versão 2.0:** Primeira fase de desenvolvimento do simulador.
+- **Versão 2.5:** Adição de caldeira, quadro de energia, motores de refrigeração, controle de potência, efeitos visuais e sonoros.
+
+## Recursos
+
+- Simulação de motores e esteiras.
+- Controle de caldeira e pressão.
+- Quadro de energia elétrica.
+- Controle de potência e produção.
+- Efeitos sonoros e partículas.
+- Animação de ventiladores industriais.
+
+## Controles
+
+- **ON:** Liga os motores.
+- **OFF:** Desliga os motores.
+- **SHUT:** Aciona o modo de emergência.
+- **SPACE:** Alterna entre as telas.
+- **ESC:** Fecha o simulador.
+
+## Instalação
+
+É necessário ter Python e Pygame instalados.
+
+```bash
+pip install pygame
+```
+
+Execute a versão desejada com:
+
+```bash
+python versoes/coi2_5.py
+```
+
+## Desenvolvimento
+
+O projeto foi desenvolvido como experiência prática de programação e simulação utilizando Python e Pygame.
+
+**Observação:** O simulador possui limitações e bugs conhecidos. Não representa um sistema industrial real.
+
+Mais atualizações poderão ser publicadas futuramente.
